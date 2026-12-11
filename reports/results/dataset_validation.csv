@@ -1,0 +1,7 @@
+Validation Check,Passed
+Correct number of files,True
+Expected total rows,True
+All files have 79 columns,True
+Label exists in all files,True
+No missing labels,True
+Same column structure,True
